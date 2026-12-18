@@ -907,6 +907,18 @@ button.appointment-secondary:hover { background:#000; color:#fff; }
 #hearing-options .aid-feature-section { margin-top:28px; }
 #hearing-options .aid-feature-grid { margin-top:22px; gap:18px; }
 #hearing-options .aid-feature-grid>div { padding:22px; }
+
+@media (min-width:768px) {
+  #hearing-options .aid-feature-grid { row-gap:10px; }
+  #hearing-options .aid-feature-grid>div {
+    display:grid;
+    grid-row:span 2;
+    grid-template-rows:subgrid;
+    row-gap:10px;
+  }
+  #hearing-options .aid-feature-grid h4 { margin-bottom:0; }
+}
+
 #hearing-options .aid-feature-note { margin-top:22px; }
 #hearing-options .pay-callout { margin-top:32px; padding:36px; }
 #hearing-options .payment-details>p+p { margin-top:16px; }
